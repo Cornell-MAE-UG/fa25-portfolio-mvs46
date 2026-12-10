@@ -48,13 +48,13 @@ header {
 }
 
 footer {
-  text-align: center;
-  margin-top: 40px;
-  font-size: 0.9em;
+  position: sticky;
+  top: 100vh;
 }
 
 .container {
   max-width: 600px;
+  display: flow-root;
 }
 
 .project-item img {
